@@ -20,7 +20,7 @@ cloud account, no server. **Read-only.***
 
 ---
 
-## 🇩🇪 Deutsch
+## Deutsch
 
 ### Installation
 
@@ -61,15 +61,15 @@ zur Viessmann Climate Solutions SE**. „Viessmann" und „Vitocal" sind Marken 
 jeweiligen Inhaber. Die App liest ausschließlich Daten und **verändert keine
 Einstellungen** der Wärmepumpe. Nutzung auf eigene Gefahr, keine Haftung.
 
-### Unterstützen
+### Unterstützung
 
-Die App ist kostenlos und werbefrei. Wenn sie dir hilft:
+Die App ist kostenlos und werbefrei. Trinkgeld:
 - ☕ **Ko-fi:** https://ko-fi.com/711it
 - 💸 **PayPal:** https://paypal.me/711IT
 
 ---
 
-## 🇬🇧 English
+## English
 
 ### Installation
 
@@ -112,6 +112,6 @@ settings. Use at your own risk; no warranty.
 
 ### Support
 
-The app is free and ad-free. If it helps you:
+The app is free and ad-free. Tips:
 - ☕ **Ko-fi:** https://ko-fi.com/711it
 - 💸 **PayPal:** https://paypal.me/711IT
