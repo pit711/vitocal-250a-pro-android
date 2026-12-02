@@ -64,8 +64,8 @@ Einstellungen** der Wärmepumpe. Nutzung auf eigene Gefahr, keine Haftung.
 ### Unterstützung
 
 Die App ist kostenlos und werbefrei. Trinkgeld:
-- ☕ **Ko-fi:** https://ko-fi.com/711it
-- 💸 **PayPal:** https://paypal.me/711IT
+- **Ko-fi:** https://ko-fi.com/711it
+- **PayPal:** https://paypal.me/711IT
 
 ---
 
@@ -113,5 +113,5 @@ settings. Use at your own risk; no warranty.
 ### Support
 
 The app is free and ad-free. Tips:
-- ☕ **Ko-fi:** https://ko-fi.com/711it
-- 💸 **PayPal:** https://paypal.me/711IT
+- **Ko-fi:** https://ko-fi.com/711it
+- **PayPal:** https://paypal.me/711IT
